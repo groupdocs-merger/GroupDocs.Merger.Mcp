@@ -1,5 +1,4 @@
 using System.ComponentModel;
-using System.Text;
 using GroupDocs.Mcp.Core;
 using GroupDocs.Mcp.Core.Licensing;
 using ModelContextProtocol.Server;
@@ -70,19 +69,8 @@ public static class MergeTool
             // Surface the underlying engine exception instead of letting it bubble
             // to ModelContextProtocol's generic "An error occurred invoking
             // 'merge'." wrapper. Pattern per Pitfall #18.
-            return FormatException(ex, resolvedNames);
+            var names = resolvedNames.Count > 0 ? string.Join(" + ", resolvedNames) : "(inputs)";
+            return ToolError.Format("Merge", names, ex);
         }
-    }
-
-    private static string FormatException(Exception ex, List<string> fileNames)
-    {
-        var sb = new StringBuilder();
-        var names = fileNames.Count > 0 ? string.Join(" + ", fileNames) : "(inputs)";
-        sb.Append($"Merge failed for '{names}': ");
-        sb.Append($"{ex.GetType().FullName}: {ex.Message}");
-        var inner = ex.InnerException;
-        for (int depth = 0; inner != null && depth < 5; depth++, inner = inner.InnerException)
-            sb.Append($" | inner({depth}): {inner.GetType().FullName}: {inner.Message}");
-        return sb.ToString();
     }
 }

@@ -1,5 +1,4 @@
 using System.ComponentModel;
-using System.Text;
 using GroupDocs.Merger.Domain.Common;
 using GroupDocs.Merger.Domain.Options;
 using GroupDocs.Mcp.Core;
@@ -95,18 +94,7 @@ public static class SplitTool
             // Surface the underlying engine exception instead of letting it bubble
             // to MCP's generic "An error occurred invoking 'split'." wrapper.
             // Pattern per Pitfall #18.
-            return FormatException(ex, resolved.FileName, pages);
+            return ToolError.Format("Split", resolved.FileName, ex, $" (pages='{pages}')");
         }
-    }
-
-    private static string FormatException(Exception ex, string fileName, string pages)
-    {
-        var sb = new StringBuilder();
-        sb.Append($"Split failed for '{fileName}' (pages='{pages}'): ");
-        sb.Append($"{ex.GetType().FullName}: {ex.Message}");
-        var inner = ex.InnerException;
-        for (int depth = 0; inner != null && depth < 5; depth++, inner = inner.InnerException)
-            sb.Append($" | inner({depth}): {inner.GetType().FullName}: {inner.Message}");
-        return sb.ToString();
     }
 }
