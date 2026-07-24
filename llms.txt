@@ -4,7 +4,7 @@ MCP server for GroupDocs.Merger — merge, split, and inspect documents via AI a
 
 ## Install
 
-- With dnx (.NET 10 SDK, no install step): `dnx GroupDocs.Merger.Mcp@26.7.0 --yes`
+- With dnx (.NET 10 SDK, no install step): `dnx GroupDocs.Merger.Mcp@26.7.1 --yes`
 - As a global dotnet tool: `dotnet tool install -g GroupDocs.Merger.Mcp` then run `groupdocs-merger-mcp`
 - As a Docker container: `docker run --rm -i -v $(pwd)/documents:/data ghcr.io/groupdocs-merger/merger-net-mcp:latest`
 - Native prerequisite for native (dnx / global tool) runs on Linux and macOS: install libgdiplus — `sudo apt-get install -y libgdiplus libfontconfig1` on Linux, `brew install mono-libgdiplus` on macOS. Not needed on Windows (GDI+ built in) or in Docker (bundled in the image).
@@ -24,6 +24,10 @@ PDF, DOCX, XLSX, PPTX, ODT, ODS, ODP, RTF, TXT, CSV, HTML, EPUB, PNG, JPG, TIFF,
 - GROUPDOCS_MCP_STORAGE_PATH — base folder for input + output (defaults to current working directory)
 - GROUPDOCS_MCP_OUTPUT_PATH — optional, routes output files to a separate folder
 - GROUPDOCS_LICENSE_PATH — path to GroupDocs.Total.lic; omit for evaluation mode (merged / split output may include watermarks)
+
+## Licensing
+
+The MCP server is MIT; the underlying GroupDocs.Merger engine requires a license for production use. Evaluation mode (no license): Processed output may carry evaluation watermarks. A single server process can open at most 15 documents; further calls fail with an evaluation-cap error until the server restarts. Free 30-day temporary license: https://purchase.groupdocs.com/temporary-license/ — purchase: https://purchase.groupdocs.com/pricing/merger/net
 
 ## Key links
 

@@ -9,6 +9,14 @@
     }
   ],
   "servers": {
+    "groupdocs-merger": {
+      "type": "stdio",
+      "command": "dnx",
+      "args": ["GroupDocs.Merger.Mcp", "--yes"],
+      "env": {
+        "GROUPDOCS_MCP_STORAGE_PATH": "${input:storage_path}"
+      }
+    },
     "groupdocs-merger-dev": {
       "type": "stdio",
       "command": "dotnet",
