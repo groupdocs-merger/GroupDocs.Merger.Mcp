@@ -13,7 +13,8 @@ args = ["GroupDocs.Merger.Mcp", "--yes"]
 
 [mcp_servers.groupdocs-merger.env]
 GROUPDOCS_MCP_STORAGE_PATH = "/path/to/documents"
-# GROUPDOCS_LICENSE_PATH = "/path/to/GroupDocs.Total.lic"   # omit for evaluation mode
+GROUPDOCS_MCP_OUTPUT_PATH = "/path/to/documents"
+GROUPDOCS_LICENSE_PATH = ""   # empty = evaluation mode; set to your GroupDocs.Total.lic to lift limits
 ```
 
-Pin a version by replacing `GroupDocs.Merger.Mcp` with `GroupDocs.Merger.Mcp@26.7.1`.
+Pin a version by replacing `GroupDocs.Merger.Mcp` with `GroupDocs.Merger.Mcp@26.7.2`.
