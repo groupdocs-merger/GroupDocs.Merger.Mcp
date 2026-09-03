@@ -24,11 +24,11 @@
   </PropertyGroup>
 
   <PropertyGroup Label="Package Versions">
-    <GroupDocsMergerMcp>26.7.2</GroupDocsMergerMcp>
+    <GroupDocsMergerMcp>26.9.0</GroupDocsMergerMcp>
   </PropertyGroup>
 
   <PropertyGroup Label="External Dependency Versions">
-    <GroupDocsMcpCore>26.4.1</GroupDocsMcpCore>
+    <GroupDocsMcpCore>26.9.0</GroupDocsMcpCore>
     <GroupDocsMerger>26.4.0</GroupDocsMerger>
     <MicrosoftExtensionsHosting>10.0.5</MicrosoftExtensionsHosting>
     <ModelContextProtocol>1.1.0</ModelContextProtocol>
