@@ -46,7 +46,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <!-- GroupDocs.Merger 26.4.0 (via GroupDocs.Merger.Net100) transitively pulls SkiaSharp + SkiaSharp.NativeAssets.Linux.NoDependencies at 3.119.2. Pin explicitly so transitive resolution stays deterministic and the native Linux .so is always present. -->
+    <!-- GroupDocs.Merger 26.11.0 (via GroupDocs.Merger.Net100) transitively pulls SkiaSharp + SkiaSharp.NativeAssets.Linux.NoDependencies at 4.155.3. Pin explicitly so transitive resolution stays deterministic and the native Linux .so is always present. -->
     <PackageReference Include="SkiaSharp.NativeAssets.Linux.NoDependencies" Version="$(SkiaSharp)" />
   </ItemGroup>
 
