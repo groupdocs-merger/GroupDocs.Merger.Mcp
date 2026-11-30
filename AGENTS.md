@@ -50,7 +50,7 @@ docker/
 - `GroupDocs.Merger` — the actual merge/split engine (a meta-package → `GroupDocs.Merger.Net100` for net10.0)
 - `ModelContextProtocol` — MCP SDK for .NET
 - `Microsoft.Extensions.Hosting` — host builder for the stdio server
-- `SkiaSharp.NativeAssets.Linux.NoDependencies` (3.119.2) — pinned because `GroupDocs.Merger.Net100` transitively requires it
+- `SkiaSharp.NativeAssets.Linux.NoDependencies` (4.155.3) — pinned because `GroupDocs.Merger.Net100` transitively requires it
 
 ## Commands you can run
 

@@ -24,17 +24,17 @@
   </PropertyGroup>
 
   <PropertyGroup Label="Package Versions">
-    <GroupDocsMergerMcp>26.9.0</GroupDocsMergerMcp>
+    <GroupDocsMergerMcp>26.11.0</GroupDocsMergerMcp>
   </PropertyGroup>
 
   <PropertyGroup Label="External Dependency Versions">
     <GroupDocsMcpCore>26.9.0</GroupDocsMcpCore>
-    <GroupDocsMerger>26.4.0</GroupDocsMerger>
+    <GroupDocsMerger>26.11.0</GroupDocsMerger>
     <MicrosoftExtensionsHosting>10.0.5</MicrosoftExtensionsHosting>
     <ModelContextProtocol>1.1.0</ModelContextProtocol>
     <MicrosoftSourceLinkGithub>8.0.0</MicrosoftSourceLinkGithub>
-    <!-- Must match the SkiaSharp version $(GroupDocsMerger) transitively pulls. Re-verify after every GroupDocsMerger bump (ABI-incompatible otherwise). GroupDocs.Merger 26.4.0 (via GroupDocs.Merger.Net100) declares SkiaSharp [3.119.2, ). -->
-    <SkiaSharp>3.119.2</SkiaSharp>
+    <!-- Must match the SkiaSharp version $(GroupDocsMerger) transitively pulls. Re-verify after every GroupDocsMerger bump (ABI-incompatible otherwise). GroupDocs.Merger 26.11.0 (via GroupDocs.Merger.Net100) declares SkiaSharp [4.155.3, ). -->
+    <SkiaSharp>4.155.3</SkiaSharp>
   </PropertyGroup>
 
   <PropertyGroup Label="NuGet Common Settings">
