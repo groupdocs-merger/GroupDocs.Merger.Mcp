@@ -12,7 +12,7 @@
 
   <PropertyGroup Label="Package information">
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
-    <PackageProjectUrl>https://github.com/groupdocs-merger/GroupDocs.Merger.Mcp</PackageProjectUrl>
+    <PackageProjectUrl>https://products.groupdocs.com/merger/mcp/</PackageProjectUrl>
     <RepositoryUrl>https://github.com/groupdocs-merger/GroupDocs.Merger.Mcp</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
     <Authors>GroupDocs Contributors</Authors>
@@ -24,7 +24,7 @@
   </PropertyGroup>
 
   <PropertyGroup Label="Package Versions">
-    <GroupDocsMergerMcp>26.12.0</GroupDocsMergerMcp>
+    <GroupDocsMergerMcp>26.12.1</GroupDocsMergerMcp>
   </PropertyGroup>
 
   <PropertyGroup Label="External Dependency Versions">

@@ -8,6 +8,8 @@
   "ghcrImage": "ghcr.io/groupdocs-merger/merger-net-mcp",
   "dockerHubImage": "groupdocs/merger-net-mcp",
   "testsRepo": "groupdocs-merger/GroupDocs.Merger.Mcp.Tests",
+  "sourceUrl": "https://github.com/groupdocs-merger/GroupDocs.Merger.Mcp",
+  "defaultBranch": "master",
   "command": "dnx",
   "args": ["GroupDocs.Merger.Mcp", "--yes"],
   "env": {

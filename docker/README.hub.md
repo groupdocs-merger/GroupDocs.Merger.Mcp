@@ -1,5 +1,7 @@
 # GroupDocs.Merger MCP Server
 
+**[Product page](https://products.groupdocs.com/merger/mcp/)** · [Documentation](https://docs.groupdocs.com/merger/mcp/) · [Source](https://github.com/groupdocs-merger/GroupDocs.Merger.Mcp)
+
 MCP server that exposes [GroupDocs.Merger](https://products.groupdocs.com/merger) as AI-callable tools for Claude, Cursor, GitHub Copilot, and other MCP agents.
 
 ## Quick start
@@ -31,7 +33,7 @@ docker run --rm -i \
 
 ## Tags & environment
 
-- Tags: `latest` + an immutable version tag per release matching NuGet (e.g. `26.7.1`).
+- Tags: `latest` + an immutable version tag per release matching NuGet (e.g. `26.12.1`).
   Platforms: `linux/amd64`, `linux/arm64`. Also on GHCR: `ghcr.io/groupdocs-merger/merger-net-mcp`.
 - `GROUPDOCS_MCP_STORAGE_PATH` (default `/data`), `GROUPDOCS_MCP_OUTPUT_PATH` (optional),
   `GROUPDOCS_LICENSE_PATH` — mount your license and point at it to leave evaluation mode
